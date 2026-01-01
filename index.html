@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Mi App en la Nube</title>
+    <style>
+        body { font-family: sans-serif; display: flex; justify-content: center; padding-top: 50px; }
+        .card { border: 1px solid #ccc; padding: 20px; border-radius: 8px; box-shadow: 2px 2px 10px #eee; }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <h2>Calculadora de Descuento</h2>
+        <input type="number" id="precio" placeholder="Precio total">
+        <button onclick="calcular()">Calcular 10%</button>
+        <p id="resultado"></p>
+    </div>
+
+    <script>
+        function calcular() {
+            const p = document.getElementById('precio').value;
+            const desc = p * 0.10;
+            document.getElementById('resultado').innerText = "El descuento es: $" + desc;
+        }
+    </script>
+</body>
+</html>
